@@ -9,6 +9,7 @@
 </head>
 <body>
 
+    <!--Header estatico-->
     <header class="site-header">
         <div class="header-container">
             <div class="logo-container">
@@ -22,10 +23,10 @@
             <nav class="main-navigation">
                 <ul>
                     <li><a href="#" class="nav-item active" id="nav-inicio">Inicio</a></li>
-                    <li><a href="#" class="nav-item">Productos</a></li>
-                    <li><a href="#" class="nav-item">Nosotros</a></li>
-                    <li><a href="#" class="nav-item">Contacto</a></li>
-                    <li><a href="#" class="nav-item">Servicios</a></li>
+                    <li><a href="#" class="nav-item" id="nav-productos">Productos</a></li>
+                    <li><a href="#" class="nav-item" id="nav-nosotros">Nosotros</a></li>
+                    <li><a href="#" class="nav-item" id="nav-contacto">Contacto</a></li>
+                    <li><a href="#" class="nav-item" id="nav-servicios">Servicios</a></li>
                 </ul>
             </nav>
 
@@ -37,8 +38,10 @@
         </div>
     </header>
 
+    <!-- Vistas de inicio -->
     <div id="view-home">
         <main>
+            <!-- Hero de inicio -->
             <section class="hero-section">
                 <div class="hero-container">
                     <div class="hero-content">
@@ -61,6 +64,7 @@
                 </div>
             </section>
 
+            <!--Sección de beneficios-->
             <section class="benefits-section">
                 <div class="benefits-container">
                     
@@ -97,6 +101,7 @@
                 </div>
             </section>
 
+            <!--sección corta de productos destacados-->
             <section class="featured-products-section">
                 <div class="section-title-wrapper">
                     <h2>Productos destacados</h2>
@@ -107,7 +112,7 @@
                     
                     <article class="product-card">
                         <div class="product-image-wrapper">
-                            <img src="serum-hidratante.jpg" alt="Sérum Hidratante">
+                            <img src="https://www.cerave.co/-/media/project/loreal/brand-sites/cerave/americas/co/products/ha-serum/ha-serum-30ml-lg.jpg?rev=-1" alt="Sérum Hidratante">
                         </div>
                         <div class="product-details">
                             <h3 class="product-name">Sérum Hidratante</h3>
@@ -122,7 +127,7 @@
 
                     <article class="product-card">
                         <div class="product-image-wrapper">
-                            <img src="crema-hidratante.jpg" alt="Crema Hidratante">
+                            <img src="https://dermatologicaco.vtexassets.com/arquivos/ids/167056-800-auto?v=638865530815970000&width=800&height=auto&aspect=true" alt="Crema Hidratante">
                         </div>
                         <div class="product-details">
                             <h3 class="product-name">Crema Hidratante</h3>
@@ -137,7 +142,7 @@
 
                     <article class="product-card">
                         <div class="product-image-wrapper">
-                            <img src="gel-limpiador.jpg" alt="Gel Limpiador Facial">
+                            <img src="https://dermatologicaco.vtexassets.com/arquivos/ids/161596/6.jpg?v=638010248362270000" alt="Gel Limpiador Facial">
                         </div>
                         <div class="product-details">
                             <h3 class="product-name">Gel Limpiador Facial</h3>
@@ -152,7 +157,7 @@
 
                     <article class="product-card">
                         <div class="product-image-wrapper">
-                            <img src="tonico-facial.jpg" alt="Tónico Facial">
+                            <img src="https://vader-prod.s3.amazonaws.com/1727458040-tonico-facial-02-66f6eaec3f906.jpg" alt="Tónico Facial">
                         </div>
                         <div class="product-details">
                             <h3 class="product-name">Tónico Facial</h3>
@@ -164,11 +169,522 @@
                             </div>
                         </div>
                     </article>
-
                 </div>
 
                 <div class="products-action-bottom">
                     <a href="#" class="btn btn-primary">Ver todos los productos &rarr;</a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- =====================================================
+         VISTA: PRODUCTOS
+    ====================================================== -->
+    <div id="view-productos" class="hide-view">
+        <main>
+            <section class="page-hero-section">
+                <div class="page-hero-container">
+                    <span class="hero-badge">NUESTRO CATÁLOGO</span>
+                    <h1 class="page-hero-title">Todos los <span class="text-highlight">productos</span></h1>
+                    <p class="page-hero-desc">Descubre nuestra línea completa de cosméticos formulados con ciencia y cuidado.</p>
+                </div>
+            </section>
+
+            <section class="catalog-section">
+                <div class="catalog-container">
+                    <!-- Filtros de categoría -->
+                    <aside class="catalog-filters">
+                        <h3>Categorías</h3>
+                        <ul class="filter-list">
+                            <li><a href="#" class="filter-item active" data-category="todos">Todos</a></li>
+                            <li><a href="#" class="filter-item" data-category="hidratacion">Hidratación</a></li>
+                            <li><a href="#" class="filter-item" data-category="limpieza">Limpieza</a></li>
+                            <li><a href="#" class="filter-item" data-category="tonicos">Tónicos</a></li>
+                            <li><a href="#" class="filter-item" data-category="proteccion">Protección Solar</a></li>
+                            <li><a href="#" class="filter-item" data-category="serums">Sérum</a></li>
+                        </ul>
+
+                        <div class="filter-divider"></div>
+
+                        <h3>Precio</h3>
+                        <ul class="filter-list">
+                            <li><a href="#" class="filter-item active">Todos los precios</a></li>
+                            <li><a href="#" class="filter-item">Menos de $20</a></li>
+                            <li><a href="#" class="filter-item">$20 — $40</a></li>
+                            <li><a href="#" class="filter-item">Más de $40</a></li>
+                        </ul>
+                    </aside>
+
+                    <!-- Grid de productos -->
+                    <div class="catalog-main">
+                        <div class="catalog-toolbar">
+                            <p class="catalog-count">Mostrando <strong>8</strong> productos</p>
+                            <div class="catalog-search-wrap">
+                                <span>🔍</span>
+                                <input type="text" class="catalog-search" placeholder="Buscar producto...">
+                            </div>
+                        </div>
+
+                        <div class="products-grid catalog-grid">
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://www.cerave.co/-/media/project/loreal/brand-sites/cerave/americas/co/products/ha-serum/ha-serum-30ml-lg.jpg?rev=-1" alt="Sérum Hidratante">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Sérum Hidratante</h3>
+                                    <p class="product-category">Hidratación</p>
+                                    <p class="product-price">$24.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://dermatologicaco.vtexassets.com/arquivos/ids/167056-800-auto?v=638865530815970000&width=800&height=auto&aspect=true" alt="Crema Hidratante">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Crema Hidratante</h3>
+                                    <p class="product-category">Hidratación</p>
+                                    <p class="product-price">$19.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://dermatologicaco.vtexassets.com/arquivos/ids/161596/6.jpg?v=638010248362270000" alt="Gel Limpiador">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Gel Limpiador Facial</h3>
+                                    <p class="product-category">Limpieza</p>
+                                    <p class="product-price">$14.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://vader-prod.s3.amazonaws.com/1727458040-tonico-facial-02-66f6eaec3f906.jpg" alt="Tónico Facial">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Tónico Facial</h3>
+                                    <p class="product-category">Tónicos</p>
+                                    <p class="product-price">$15.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://lapeau.com.co/cdn/shop/files/SVR_Sun_Secure_Extreme_Protector_Solar_Gel_SPF50_x_50_ml.webp?v=1748290520" alt="Protector Solar">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Protector Solar SPF 50</h3>
+                                    <p class="product-category">Protección Solar</p>
+                                    <p class="product-price">$29.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://static.sweetcare.com/img/prd/488/v-638200520084398004/cetaphil-010976cc_01.webp" alt="Exfoliante Suave">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Exfoliante Suave</h3>
+                                    <p class="product-category">Limpieza</p>
+                                    <p class="product-price">$18.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/pud/pud00608/y/88.jpg" alt="Sérum Vitamina C">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Sérum Vitamina C</h3>
+                                    <p class="product-category">Sérum</p>
+                                    <p class="product-price">$34.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://aratiendas.com/wp-content/uploads/2024/03/AGUA-MICELAR-BE-BEAUTY-X250ML.webp" alt="Agua Micelar">
+                                </div>
+                                <div class="product-details">
+                                    <h3 class="product-name">Agua Micelar</h3>
+                                    <p class="product-category">Limpieza</p>
+                                    <p class="product-price">$12.99</p>
+                                    <div class="product-card-actions">
+                                        <a href="#" class="btn-view-details">Ver detalles</a>
+                                        <button class="btn-add-cart" aria-label="Añadir al carrito">🛒</button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- =====================================================
+         VISTA: NOSOTROS
+    ====================================================== -->
+    <div id="view-nosotros" class="hide-view">
+        <main>
+            <section class="page-hero-section">
+                <div class="page-hero-container">
+                    <span class="hero-badge">QUIÉNES SOMOS</span>
+                    <h1 class="page-hero-title">Ciencia al servicio de <span class="text-highlight">tu belleza</span></h1>
+                    <p class="page-hero-desc">Somos un equipo apasionado por la cosmética y la investigación, comprometidos con tu bienestar.</p>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <div class="about-container">
+                    <div class="about-text-block">
+                        <span class="section-label">Nuestra historia</span>
+                        <h2>De la investigación <br>al cuidado <span class="text-highlight">diario</span></h2>
+                        <p>CosmeticLAB nació de la convicción de que los mejores productos cosméticos son aquellos que combinan ciencia rigurosa con ingredientes de calidad. Cada fórmula que desarrollamos pasa por un proceso de investigación y prueba antes de llegar a tus manos.</p>
+                        <p>Creemos que la belleza no tiene una sola forma y que cada piel merece atención personalizada. Por eso nuestro catálogo está diseñado para adaptarse a diferentes tipos de piel y necesidades.</p>
+                    </div>
+                    <div class="about-image-block">
+                        <div class="about-image-placeholder">
+                            <span>🧪</span>
+                            <p>Laboratorio CosmeticLAB</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="values-section">
+                <div class="values-container">
+                    <div class="section-title-wrapper">
+                        <h2>Nuestros valores</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <span class="value-icon">🔬</span>
+                            <h3>Investigación</h3>
+                            <p>Cada producto es respaldado por investigación científica y pruebas de eficacia antes de su lanzamiento.</p>
+                        </div>
+                        <div class="value-card">
+                            <span class="value-icon">🌿</span>
+                            <h3>Sostenibilidad</h3>
+                            <p>Seleccionamos ingredientes responsables con el medio ambiente y empaque eco-friendly siempre que es posible.</p>
+                        </div>
+                        <div class="value-card">
+                            <span class="value-icon">💙</span>
+                            <h3>Inclusividad</h3>
+                            <p>Formulamos para todos los tipos de piel, sin excepción. Tu piel es única y merece productos pensados para ella.</p>
+                        </div>
+                        <div class="value-card">
+                            <span class="value-icon">✅</span>
+                            <h3>Transparencia</h3>
+                            <p>Publicamos todos los ingredientes de nuestras fórmulas. Sin secretos, sin ingredientes ocultos.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="team-section">
+                <div class="team-container">
+                    <div class="section-title-wrapper">
+                        <h2>Nuestro equipo</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <div class="team-avatar">👩‍🔬</div>
+                            <h4>Dra. Ana López</h4>
+                            <p class="team-role">Directora de Investigación</p>
+                            <p class="team-bio">Química cosmética con 10 años de experiencia en formulación.</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-avatar">👨‍💻</div>
+                            <h4>Carlos Méndez</h4>
+                            <p class="team-role">Director de Tecnología</p>
+                            <p class="team-bio">Especialista en plataformas digitales para el sector cosmético.</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-avatar">👩‍💼</div>
+                            <h4>María Torres</h4>
+                            <p class="team-role">Directora Comercial</p>
+                            <p class="team-bio">Experta en atención al cliente y experiencia de compra.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- =====================================================
+         VISTA: SERVICIOS
+    ====================================================== -->
+    <div id="view-servicios" class="hide-view">
+        <main>
+            <section class="page-hero-section">
+                <div class="page-hero-container">
+                    <span class="hero-badge">LO QUE OFRECEMOS</span>
+                    <h1 class="page-hero-title">Servicios pensados <span class="text-highlight">para ti</span></h1>
+                    <p class="page-hero-desc">Más allá de los productos, te ofrecemos experiencias de cuidado personalizadas.</p>
+                </div>
+            </section>
+
+            <!-- Servicios generales -->
+            <section class="services-section">
+                <div class="services-container">
+                    <div class="service-block">
+                        <div class="service-icon-big">💆‍♀️</div>
+                        <div class="service-info">
+                            <h3>Asesoría de Skincare</h3>
+                            <p>Sesión personalizada con nuestros especialistas para identificar tu tipo de piel y diseñar una rutina de cuidado ideal para ti. Incluye análisis de piel y recomendación de productos.</p>
+                            <ul class="service-features">
+                                <li>✓ Análisis de tipo de piel</li>
+                                <li>✓ Rutina AM/PM personalizada</li>
+                                <li>✓ Recomendación de productos</li>
+                                <li>✓ Seguimiento a los 30 días</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="service-block service-block-reverse">
+                        <div class="service-icon-big">🧴</div>
+                        <div class="service-info">
+                            <h3>Facial de Limpieza Profunda</h3>
+                            <p>Tratamiento profesional de limpieza e hidratación usando nuestra línea de productos LAB. Elimina impurezas, equilibra el pH e hidrata profundamente en una sola sesión.</p>
+                            <ul class="service-features">
+                                <li>✓ Limpieza con vapor</li>
+                                <li>✓ Exfoliación enzimática</li>
+                                <li>✓ Mascarilla hidratante</li>
+                                <li>✓ Duración: 60 min</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="service-block">
+                        <div class="service-icon-big">⚗️</div>
+                        <div class="service-info">
+                            <h3>Tratamiento Anti-edad</h3>
+                            <p>Protocolo especializado con ingredientes activos de alta concentración para reducir líneas de expresión y mejorar la firmeza de la piel. Resultados visibles desde la primera sesión.</p>
+                            <ul class="service-features">
+                                <li>✓ Sérum vitamina C y retinol</li>
+                                <li>✓ Masaje facial lifting</li>
+                                <li>✓ Mascarilla colágeno</li>
+                                <li>✓ Duración: 75 min</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Servicios cosméticos agendables -->
+            <section class="booking-section">
+                <div class="booking-container">
+                    <div class="section-title-wrapper">
+                        <h2>Agenda tu <span class="text-highlight">cita</span></h2>
+                        <div class="title-underline"></div>
+                        <p class="section-subtitle">Selecciona el servicio y el horario que mejor se adapte a ti</p>
+                    </div>
+
+                    <div class="booking-cards-grid">
+                        <div class="booking-card">
+                            <div class="booking-card-header">
+                                <span class="booking-icon">💆‍♀️</span>
+                                <div>
+                                    <h4>Asesoría Skincare</h4>
+                                    <p class="booking-duration">⏱ 45 min</p>
+                                </div>
+                            </div>
+                            <p class="booking-price">$35.000 COP</p>
+                            <p class="booking-desc">Diagnóstico y rutina personalizada con especialista certificada.</p>
+                            <button class="btn btn-primary btn-book" data-service="Asesoría Skincare">Agendar ahora</button>
+                        </div>
+
+                        <div class="booking-card booking-card-featured">
+                            <div class="booking-featured-badge">MÁS POPULAR</div>
+                            <div class="booking-card-header">
+                                <span class="booking-icon">🧴</span>
+                                <div>
+                                    <h4>Facial Limpieza</h4>
+                                    <p class="booking-duration">⏱ 60 min</p>
+                                </div>
+                            </div>
+                            <p class="booking-price">$65.000 COP</p>
+                            <p class="booking-desc">Limpieza profunda + hidratación con productos LAB profesionales.</p>
+                            <button class="btn btn-primary btn-book" data-service="Facial Limpieza">Agendar ahora</button>
+                        </div>
+
+                        <div class="booking-card">
+                            <div class="booking-card-header">
+                                <span class="booking-icon">⚗️</span>
+                                <div>
+                                    <h4>Tratamiento Anti-edad</h4>
+                                    <p class="booking-duration">⏱ 75 min</p>
+                                </div>
+                            </div>
+                            <p class="booking-price">$90.000 COP</p>
+                            <p class="booking-desc">Protocolo activo con vitamina C, retinol y masaje lifting facial.</p>
+                            <button class="btn btn-primary btn-book" data-service="Tratamiento Anti-edad">Agendar ahora</button>
+                        </div>
+
+                        <div class="booking-card">
+                            <div class="booking-card-header">
+                                <span class="booking-icon">🌿</span>
+                                <div>
+                                    <h4>Hidratación Intensiva</h4>
+                                    <p class="booking-duration">⏱ 50 min</p>
+                                </div>
+                            </div>
+                            <p class="booking-price">$55.000 COP</p>
+                            <p class="booking-desc">Ideal para pieles sensibles o deshidratadas. Mascarilla de ácido hialurónico.</p>
+                            <button class="btn btn-primary btn-book" data-service="Hidratación Intensiva">Agendar ahora</button>
+                        </div>
+                    </div>
+
+                    <!-- Modal de agendamiento simple -->
+                    <div id="booking-modal" class="booking-modal hide-view">
+                        <div class="booking-modal-card">
+                            <button class="booking-modal-close" id="btn-close-booking">✕</button>
+                            <h3>Agendar: <span id="modal-service-name" class="text-highlight"></span></h3>
+                            <p class="booking-modal-sub">Elige fecha y hora para tu cita</p>
+                            <div class="form-group">
+                                <label>Nombre completo</label>
+                                <div class="input-wrapper"><span class="input-icon">👤</span><input type="text" placeholder="Tu nombre"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>Correo electrónico</label>
+                                <div class="input-wrapper"><span class="input-icon">✉️</span><input type="email" placeholder="tu@correo.com"></div>
+                            </div>
+                            <div class="booking-datetime-row">
+                                <div class="form-group">
+                                    <label>Fecha</label>
+                                    <div class="input-wrapper"><span class="input-icon">📅</span><input type="date"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Hora</label>
+                                    <div class="input-wrapper"><span class="input-icon">⏰</span>
+                                        <select class="booking-select">
+                                            <option>08:00 AM</option>
+                                            <option>09:00 AM</option>
+                                            <option>10:00 AM</option>
+                                            <option>11:00 AM</option>
+                                            <option>02:00 PM</option>
+                                            <option>03:00 PM</option>
+                                            <option>04:00 PM</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary btn-submit-booking" id="btn-confirm-booking">Confirmar cita</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- =====================================================
+         VISTA: CONTACTO
+    ====================================================== -->
+    <div id="view-contacto" class="hide-view">
+        <main>
+            <section class="page-hero-section">
+                <div class="page-hero-container">
+                    <span class="hero-badge">ESTAMOS AQUÍ</span>
+                    <h1 class="page-hero-title">Hablemos de <span class="text-highlight">tu piel</span></h1>
+                    <p class="page-hero-desc">Escríbenos, llámanos o visítanos. Nuestro equipo está listo para ayudarte.</p>
+                </div>
+            </section>
+
+            <section class="contact-section">
+                <div class="contact-container">
+                    <!-- Info de contacto -->
+                    <div class="contact-info-col">
+                        <h3>Información de contacto</h3>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">✉️</div>
+                            <div>
+                                <strong>Correo electrónico</strong>
+                                <p>hola@cosmeticlab.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📞</div>
+                            <div>
+                                <strong>Teléfono / WhatsApp</strong>
+                                <p>+57 300 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📍</div>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Bogotá, Colombia</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">🕐</div>
+                            <div>
+                                <strong>Horario de atención</strong>
+                                <p>Lunes a viernes: 8:00 AM – 6:00 PM</p>
+                                <p>Sábados: 9:00 AM – 2:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <p>Síguenos en redes</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="Instagram">📸</a>
+                                <a href="#" aria-label="Facebook">📘</a>
+                                <a href="#" aria-label="TikTok">🎵</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario de contacto -->
+                    <div class="contact-form-col">
+                        <h3>Envíanos un mensaje</h3>
+                        <form id="form-contact">
+                            <div class="contact-form-row">
+                                <div class="form-group">
+                                    <label>Nombre</label>
+                                    <div class="input-wrapper"><span class="input-icon">👤</span><input type="text" placeholder="Tu nombre completo"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Correo</label>
+                                    <div class="input-wrapper"><span class="input-icon">✉️</span><input type="email" placeholder="tu@correo.com"></div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Asunto</label>
+                                <div class="input-wrapper"><span class="input-icon">📝</span><input type="text" placeholder="¿En qué podemos ayudarte?"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>Mensaje</label>
+                                <textarea class="contact-textarea" placeholder="Cuéntanos más sobre tu consulta..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-contact-submit">Enviar mensaje →</button>
+                        </form>
+                    </div>
                 </div>
             </section>
         </main>
@@ -251,11 +767,17 @@
                 <p class="footer-brand-desc">
                     Innovación, ciencia y belleza se unen para ofrecerte lo mejor en cuidado cosmético.
                 </p>
+
                 <div class="social-links">
-                    <a href="#" aria-label="Instagram">📸</a>
-                    <a href="#" aria-label="Facebook">📘</a>
-                    <a href="#" aria-label="TikTok">🎵</a>
-                    <a href="#" aria-label="YouTube">📺</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                        <img src="img/facebook.png" alt="Facebook">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                        <img src="img/Instagram.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.whatsapp.com/?lang=es" target="_blank" rel="noopener noreferrer">
+                        <img src="img/Whatsapp.png" alt="WhatsApp">
+                    </a>
                 </div>
             </div>
 
